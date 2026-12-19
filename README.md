@@ -1,6 +1,6 @@
 # Turn-Based Text RPG Battle Simulator
 
-A modular command-line RPG built with Python, featuring multiple hero classes, wave-based enemy combat, and a persistent CSV leaderboard.
+A modular command line RPG built with Python, featuring multiple hero classes, wave based enemy combat, and a persistent CSV leaderboard.
 
 ## Features
 - **Class System (OOP):** Play as a Warrior or Mage with distinct stats and special skills.
