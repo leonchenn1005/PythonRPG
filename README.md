@@ -11,4 +11,4 @@ A modular command line RPG built with Python, featuring multiple hero classes, w
 ## How to Run
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/leonchenn1005/PythonRPG.git]
+   https://github.com/leonchenn1005/PythonRPG.git
