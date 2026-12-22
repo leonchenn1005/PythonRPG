@@ -7,8 +7,3 @@ A modular command line RPG built with Python, featuring multiple hero classes, w
 - **Wave Combat:** Battle progressively stronger enemies with randomized damage and critical hits.
 - **Resource Management:** Balance potions and special attack charges across waves.
 - **Hall of Heroes:** Automatically records and ranks top runs in a local CSV file.
-
-## How to Run
-1. Clone this repository:
-   ```bash
-   https://github.com/leonchenn1005/PythonRPG.git
